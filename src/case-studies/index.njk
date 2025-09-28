@@ -1,0 +1,16 @@
+---
+layout: layouts/page.njk
+title: Case Studies
+description: Selected results from recent work.
+---
+<ul class="list">
+    {% for cs in collections.cases %}
+        <li class="card">
+            <h3>
+                <a href="{{ cs.url }}">{{ cs.data.title }}</a>
+            </h3>
+            <p class="muted">{{ cs.data.client }} · {{ cs.date | readableDate }}</p>
+            <p>{{ cs.data.summary }}</p>
+        </li>
+    {% endfor %}
+</ul>

@@ -1,0 +1,144 @@
+:root {
+  --bg: #0b0d10;
+  --card: #0f1217;
+  --mute: #a0a8b8;
+  --text: #e8edf3;
+  --brand: #6ea8fe;
+  --accent: #7ee787;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    "Helvetica Neue", Arial;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+.prose h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.prose p {
+  color: var(--text);
+}
+.muted {
+  color: var(--mute);
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(11, 13, 16, 0.75);
+  backdrop-filter: saturate(180%) blur(8px);
+  border-bottom: 1px solid #1a1f27;
+}
+.site-header .brand {
+  font-weight: 700;
+}
+.site-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+.site-header nav a {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+}
+.site-header nav a.active,
+.btn.primary {
+  background: var(--brand);
+  color: #09111a;
+}
+.hero {
+  padding: 6rem 0;
+  background: linear-gradient(
+    120deg,
+    rgba(110, 168, 254, 0.15),
+    rgba(126, 231, 135, 0.12)
+  );
+  border-bottom: 1px solid #1a1f27;
+}
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin: 0 0 0.5rem 0;
+}
+.cta {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.btn {
+  display: inline-block;
+  border: 1px solid #2a3340;
+  border-radius: 0.75rem;
+  padding: 0.6rem 0.9rem;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.site-footer {
+  border-top: 1px solid #1a1f27;
+  margin-top: 4rem;
+}
+.card {
+  background: var(--card);
+  border: 1px solid #1a1f27;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.list {
+  display: grid;
+  gap: 0.75rem;
+}
+label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  background: #0a0d12;
+  border: 1px solid #1a1f27;
+  color: var(--text);
+  border-radius: 0.5rem;
+}
+form .btn {
+  margin-top: 0.5rem;
+}

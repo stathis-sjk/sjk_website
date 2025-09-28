@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+permalink: '/'
+---
+{% include 'components/hero.njk' %}
+<section class="container">
+    <div class="cards">
+        <div class="card">
+            <h3>Cloud & DevOps</h3>
+            <p>EKS, ECS, Terraform, CI/CD, observability.</p>
+        </div>
+        <div class="card">
+            <h3>Web & APIs</h3>
+            <p>Next.js, FastAPI/Django, PostgreSQL. From MVP to scale.</p>
+        </div>
+        <div class="card">
+            <h3>Consulting</h3>
+            <p>Architecture reviews, cost optimization, team enablement.</p>
+        </div>
+    </div>
+    {% include 'components/testimonial.njk' %}
+</section>

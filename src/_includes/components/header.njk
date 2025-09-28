@@ -1,0 +1,14 @@
+<header class="site-header">
+    <div class="container flex">
+        <a class="brand" href="/">{{ site.name }}</a>
+        <nav>
+            <ul>
+                {% for item in site.nav %}
+                    <li>
+                        <a href="{{ item.url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a>
+                    </li>
+                {% endfor %}
+            </ul>
+        </nav>
+    </div>
+</header>
